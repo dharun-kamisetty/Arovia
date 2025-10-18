@@ -1,0 +1,5 @@
+backend/.env 
+repo1/
+repo2/
+git rm --cached health-desk-AI/backend/ai4bharat_asr/NeMo
+git rm --cached health-desk-AI/backend/ai4bharat_asr/indic-asr-api-backend

@@ -1,0 +1,27 @@
+[project]
+name = "health-desk-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate==1.2.1",
+    "datasets[audio]>=4.2.0",
+    "fastapi>=0.104.0",
+    "geopy>=2.3.0",
+    "groq>=0.32.0",
+    "httpx>=0.24.0",
+    "librosa>=0.11.0",
+    "nemo-toolkit[asr]>=2.1.0",
+    "numpy==2.2.1",
+    "pydantic==2.10.5",
+    "pydub==0.25.1",
+    "python-dotenv>=1.1.1",
+    "python-multipart==0.0.20",
+    "requests>=2.31.0",
+    "soundfile>=0.13.1",
+    "torch>=2.0.0",
+    "transformers>=4.30.0",
+    "uvicorn[standard]==0.34.0",
+    "websockets>=15.0.1",
+]
